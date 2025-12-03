@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body{
+                display: flex;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 10%;
+                margin: 5vh;
+                overflow: hidden;
+            }
+            .scrollable-text{
+                position: absolute;
+                white-space: nowrap;
+                animation: scrollText 100s linear infinite;
+            }
+            .blink-text{
+                animation: blinkText 20s alternate infinite;
+            }
+            @keyframes scrollText{
+                0%{
+                    transform: translateX(100%);
+                }
+                100%{
+                    transform: translateX(-100%);
+                }
+            }
+            @keyframes blinkText{
+                0%,100%{
+                    opacity: 1;
+                }
+                50%{
+                    opacity: 0;
+                }
+            }
+        </style>
+        <title>CSS ANIMATION DEMO</title>
+    </head>
+    <body>
+        <div class="scrollable-text">
+            This is a scrollable text that scrolls from left to right.
+        </div>
+        <div class="blink-text">
+            <p>This is a blink text that blinks at regular interval.</p>
+            <p>show results in a different line</p>
+        </div>
+    </body>
+</html>
